@@ -1,3 +1,3 @@
 <?php
-echo "<h1>Welcome to ApexPlanet Internship Task-1</h1>";
+echo "<h1>Task-1 is successfully completed</h1>";
 ?>
